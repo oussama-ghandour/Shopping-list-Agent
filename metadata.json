@@ -1,0 +1,6 @@
+{
+  "name": "Table & Toast",
+  "description": "A local-first party planner shopping agent powered by a built-in curated catalog, guest quantity scaling, budget optimization, and interactive event checklists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
